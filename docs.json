@@ -119,6 +119,38 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Cộng đồng",
+        "groups": [
+          {
+            "group": "Câu lạc bộ",
+            "icon": "users",
+            "pages": [
+              "club/create-club",
+              "club/find-and-join",
+              "club/manage-members",
+              "club/club-announcements",
+              "club/club-sessions",
+              "club/club-dues",
+              "club/club-fund-ledger"
+            ]
+          },
+          {
+            "group": "Buổi giao lưu",
+            "icon": "calendar-days",
+            "pages": [
+              "session/find-and-join",
+              "session/my-sessions",
+              "session/create-session",
+              "session/manage-participants",
+              "session/courts-and-scoring",
+              "session/bill-and-split",
+              "session/edit-or-cancel",
+              "session/chat-and-review"
+            ]
+          }
+        ]
       }
     ],
     "global": {
